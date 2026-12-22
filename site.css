@@ -1,0 +1,13 @@
+/* Small independent interaction and accessibility layer over the original layout. */
+[data-experience]{cursor:pointer!important;height:auto!important;min-height:0!important}
+.experience-description{font-family:"PingFang SC","Microsoft YaHei",sans-serif;font-size:12px;line-height:1.8;color:#777;width:100%;padding-top:12px;white-space:normal;text-align:left}
+.experience-description[hidden]{display:none!important}
+[data-experience]:focus-visible,a:focus-visible{outline:2px solid #777;outline-offset:5px;border-radius:4px}
+[data-experience][aria-expanded="true"] [data-framer-name="01 button"]{transform:rotate(45deg);transition:transform .2s}
+html{scroll-behavior:smooth}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+body[data-page="about"] main h1{font-size:clamp(32px,3.5vw,56px)!important;line-height:1.2!important}
+.framer-u6t121{pointer-events:none;transition:opacity .2s,transform .2s}
+@media(hover:hover){*:hover>.framer-u6t121{opacity:1!important;transform:rotate(-8deg)!important}}
+.site-layout-mobile{display:none}
+@media(max-width:1199px){.site-layout-desktop{display:none!important}.site-layout-mobile{display:block!important}}
